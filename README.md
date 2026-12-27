@@ -8,93 +8,179 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="mailto:hello@navodhya.dev">Email</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://github.com/Navodhya-Fernando?tab=repositories">Repositories</a>
+<a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:hello@navodhya.dev">Email</a> &nbsp;·&nbsp;
+<a href="https://github.com/Navodhya-Fernando?tab=repositories">Repositories</a>
+
+<br><br>
+
+<strong>Senior Solutions Engineer at DreamShift</strong> | Sri Lanka
 
 </div>
 
-### From requirements to production.
+I work across **requirements, architecture, development, deployment and production support** for AI, data and cloud systems. My experience includes internal business applications, data platforms, retrieval-based AI and cloud integrations.
 
-I design, build and support internal AI, data and cloud systems at **DreamShift**, working across requirements, architecture, development, deployment and production support.
-
-My core tools are **Python, SQL, FastAPI, Next.js, LLMs, RAG, Google Cloud and AWS**. I am interested in AI and solutions engineering roles, and in applying engineering to sports analytics over time.
+I am interested in **AI engineering, solutions engineering and sports analytics**.
 
 ---
 
-### 01 / Selected projects
+## 01 / Professional engineering work
+
+<sub>Selected work from DreamShift and Team Averlem. Production and organization repositories remain private. Descriptions cover engineering scope, not confidential systems or data.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub>AI APPLICATION / SOLO</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/one-more-try">One More Try</a></h3>
-<p>Interview practice using a local language model. Turns a CV and job description into tailored questions and feedback.</p>
-<sub>Python · FastAPI · Ollama · Gemma 3</sub>
+<sub>DATA PLATFORM / DREAMSHIFT</sub>
+<h3>DreamShift Portal</h3>
+<p>Built data integrations and reporting workflows across sales, marketing and operations, including monitored syncs and access-controlled dashboards.</p>
+<sub>Python · FastAPI · React · PostgreSQL · Google Cloud Run · Docker</sub>
 </td>
 <td width="50%" valign="top">
-<sub>RETRIEVAL &amp; ROUTING / TEAM</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/island-trails-ai">Guide Ayya</a></h3>
-<p>A Sri Lankan travel assistant that answers from retrieved sources and plans routes. I worked on data ingestion and routing.</p>
-<sub>Python · RAG · FastAPI · NIBM group project</sub>
+<sub>AI SYSTEMS / DREAMSHIFT</sub>
+<h3>Talent Intelligence</h3>
+<p>Built a pipeline for structured CV information, taxonomy-based entity resolution, explainable job matching and human review of uncertain results.</p>
+<sub>Python · FastAPI · PostgreSQL · pgvector · LLMs</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<sub>SPORTS DATA / SOLO</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/PitchLink---Euro-2024">PitchLink Euro 2024</a></h3>
-<p>Football passing networks analysed with graph algorithms and explored through an interactive tactical view.</p>
-<sub>Python · NetworkX · Bokeh · Neo4j utilities</sub>
+<sub>INTERNAL APPLICATIONS / DREAMSHIFT</sub>
+<h3>DreamShift One</h3>
+<p>Worked on a staff workspace covering projects, tasks and communication, alongside an AI service desk with source-grounded responses.</p>
+<sub>Next.js · TypeScript · MongoDB · FastAPI · RAG</sub>
 </td>
 <td width="50%" valign="top">
-<sub>CLOUD &amp; SPORTS ANALYTICS / TEAM</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/F1-DataLens">F1 DataLens</a></h3>
-<p>A Formula 1 analytics application built for a cloud computing module. My focus was cloud, DevOps and backend work.</p>
-<sub>AWS S3 · Lambda · API Gateway · NIBM group project</sub>
+<sub>FULL-STACK SYSTEMS / DREAMSHIFT</sub>
+<h3>Projects &amp; Payments</h3>
+<p>Built project-submission, review, approval and payment-tracking workflows with role-based access and multi-currency handling.</p>
+<sub>Next.js · TypeScript · PostgreSQL · Supabase · Vercel</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>RETRIEVAL / DREAMSHIFT</sub>
+<h3>Website AI Assistant</h3>
+<p>Developed document-grounded answers, team handover and serverless integrations for visitor support.</p>
+<sub>JavaScript · Cloudflare Workers · Vectorize · D1</sub>
+</td>
+<td width="50%" valign="top">
+<sub>AI / TEAM AVERLEM</sub>
+<h3>TenderLens AI</h3>
+<p>Contributed React development, multilingual interfaces and validation steps for an AI-assisted tender and supplier review product.</p>
+<sub>React · TypeScript · FastAPI · LangGraph · Group project</sub>
 </td>
 </tr>
 </table>
 
-**More work:** [VocalViz](https://github.com/Navodhya-Fernando/vocal-viz) (audio analysis) · [Movie Sampler](https://github.com/Navodhya-Fernando/movie-sampler) (MongoDB data sampling) · [The Online Kuppiya](https://github.com/Navodhya-Fernando/The-Online-Kuppiya) (group NoSQL project; backend, data engineering and DevOps, with the live demo currently under repair).
+## 02 / Selected public and academic projects
 
-Guide Ayya's README lists the project contributors and their roles. F1 DataLens was a group project; the full teammate list will be added once verified.
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>LOCAL AI / SOLO</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/one-more-try">One More Try</a></h3>
+<p>Interview practice using local model inference to generate questions and give feedback based on a CV and job description.</p>
+<sub>FastAPI · Ollama · Gemma 3 · React</sub>
+</td>
+<td width="50%" valign="top">
+<sub>SPORTS ANALYTICS / SOLO</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/PitchLink---Euro-2024">PitchLink Euro 2024</a></h3>
+<p>Football passing networks, centrality measures and player communities in an interactive tactical visualisation.</p>
+<sub>Python · NetworkX · Bokeh · Docker</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>RAG &amp; ROUTING / NIBM GROUP PROJECT</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/island-trails-ai">Guide Ayya</a></h3>
+<p>Document-grounded Sri Lankan travel assistant. I coordinated the team and worked on ingestion, route planning and DevOps. LangGraph and knowledge graph features are planned.</p>
+<sub>Python · FastAPI · ChromaDB · Gradio</sub>
+</td>
+<td width="50%" valign="top">
+<sub>CLOUD / NIBM GROUP PROJECT</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/F1-DataLens">F1 DataLens</a></h3>
+<p>Formula 1 analytics application using AWS serverless services. My work focused on cloud infrastructure, DevOps and backend integration.</p>
+<sub>AWS Lambda · API Gateway · S3 · CloudFront</sub>
+</td>
+</tr>
+</table>
+
+**Additional work:** [VocalViz](https://github.com/Navodhya-Fernando/vocal-viz) · [Movie Sampler](https://github.com/Navodhya-Fernando/movie-sampler) · [The Online Kuppiya](https://github.com/Navodhya-Fernando/The-Online-Kuppiya) (group project; backend, data engineering and DevOps; hosted demo under repair).
+
+**InsideF1:** Team data engineering project. As cloud and system architect, I designed the cloud architecture, integrated pipeline components and developed the Race Control interface. The organization code and work-in-progress components are not presented as public releases.
 
 ---
 
-### 02 / Engineering focus
+## 03 / Engineering toolbox
 
-| Systems development | AI and data | Cloud and delivery |
-| :--- | :--- | :--- |
-| Python · FastAPI · Next.js | SQL · LLM applications · RAG | Google Cloud · AWS · deployment and support |
+<div align="center">
 
----
+<img alt="Technology icons: Python, TypeScript, JavaScript, React, Next.js, FastAPI, PostgreSQL, MongoDB, AWS, Google Cloud, Docker, Cloudflare, Git and GitHub Actions" src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,mongodb,aws,gcp,docker,cloudflare,git,githubactions&perline=7" />
 
-### 03 / Experience
+</div>
 
-| Period | Role |
+<br>
+
+| Area | Tools and technologies |
 | :--- | :--- |
-| Dec 2026 - present | **Senior Solutions Engineer**, DreamShift |
-| Oct 2025 - Dec 2026 | Data & Web Systems Engineer, DreamShift |
-| Jun 2024 - Oct 2025 | Data & Operations Specialist, DreamShift |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **Web and APIs** | React, Next.js, FastAPI, Node.js, Express |
+| **AI and data** | LLM integration, RAG, ChromaDB, pgvector, pandas, PostgreSQL, MongoDB |
+| **Cloud** | AWS, Google Cloud, Cloudflare, Supabase, Vercel |
+| **Delivery and automation** | Docker, GitHub Actions, Git, n8n, CI/CD |
 
 ---
 
-### 04 / Education and recognition
+## 04 / Experience and education
 
-**NIBM, Sri Lanka**
-- HND in Data Science, Dec 2025 - Feb 2027 (expected)
-- Advanced Diploma in Data Science, Sep 2024 - Sep 2025
+| Experience | Period |
+| :--- | :--- |
+| **Senior Solutions Engineer**, DreamShift | Dec 2026 - present |
+| Data & Web Systems Engineer, DreamShift | Oct 2025 - Dec 2026 |
+| Data & Operations Specialist, DreamShift | Jun 2024 - Oct 2025 |
 
-**Awards**
-- **1st place, Octwave 3.0** - FlexiCarbon 2.0, Team ZeeBlitz
-- **First runner-up, Innodata AI Catalyst 2026, External Category** - TenderLens AI, Team Averlem
+| Education | Period |
+| :--- | :--- |
+| **HND in Data Science**, NIBM | Dec 2025 - Feb 2027 (expected) |
+| Advanced Diploma in Data Science, NIBM | Sep 2024 - Sep 2025 |
+
+---
+
+## 05 / Awards and hackathons
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>FIRST PLACE / TEAM ZEEBLITZ</sub>
+<h3>Octwave 3.0</h3>
+<p>FlexiCarbon 2.0, an industrial scheduling and energy-efficiency project. My work included the operator interface, data visualisation and AI-governance elements.</p>
+</td>
+<td width="50%" valign="top">
+<sub>FIRST RUNNER-UP / TEAM AVERLEM</sub>
+<h3>Innodata AI Catalyst 2026</h3>
+<p>External Category, TenderLens AI. My work included React interfaces, multilingual support and validation steps.</p>
+</td>
+</tr>
+</table>
+
+**Hackathon participation:** MLH-affiliated Massachusetts hackathon, 2026. Exact event name and official participation badge to be linked after verification.
+
+---
+
+## 06 / Public GitHub activity
+
+<div align="center">
+<img alt="Public GitHub repository activity, refreshed from public GitHub data" src="./assets/public-activity.svg" width="95%">
+</div>
+
+<sub>This panel uses public repository metadata only. Private organization projects, source code and business data are excluded.</sub>
 
 ---
 
 <div align="center">
+<strong>Let's connect</strong>
 
-<sub>Interested in AI systems, solutions engineering and sports analytics.</sub>
-
-<br>
-
-<a href="mailto:hello@navodhya.dev">hello@navodhya.dev</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a>
+<a href="mailto:hello@navodhya.dev">hello@navodhya.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a>
 
 </div>
