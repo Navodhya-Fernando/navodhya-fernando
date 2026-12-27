@@ -23,58 +23,13 @@ I build AI, data and cloud systems, and I handle the whole job: requirements, ar
 
 ## Tech stack
 
-<p>
-<b>Languages</b><br>
-<img src="assets/badges/python.svg" height="28" alt="Python">
-<img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
-<img src="assets/badges/javascript.svg" height="28" alt="JavaScript">
-<img src="assets/badges/sql.svg" height="28" alt="SQL">
-</p>
-<p>
-<b>Front end</b><br>
-<img src="assets/badges/react.svg" height="28" alt="React">
-<img src="assets/badges/nextjs.svg" height="28" alt="Next.js">
-<img src="assets/badges/vite.svg" height="28" alt="Vite">
-<img src="assets/badges/tailwind-css.svg" height="28" alt="Tailwind CSS">
-<img src="assets/badges/threejs.svg" height="28" alt="Three.js">
-<img src="assets/badges/streamlit.svg" height="28" alt="Streamlit">
-</p>
-<p>
-<b>Back end</b><br>
-<img src="assets/badges/fastapi.svg" height="28" alt="FastAPI">
-<img src="assets/badges/nodejs.svg" height="28" alt="Node.js">
-<img src="assets/badges/express.svg" height="28" alt="Express">
-<img src="assets/badges/pydantic.svg" height="28" alt="Pydantic">
-</p>
-<p>
-<b>Databases</b><br>
-<img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL">
-<img src="assets/badges/mongodb.svg" height="28" alt="MongoDB">
-<img src="assets/badges/bigquery.svg" height="28" alt="BigQuery">
-<img src="assets/badges/supabase.svg" height="28" alt="Supabase">
-<img src="assets/badges/chromadb.svg" height="28" alt="ChromaDB">
-<img src="assets/badges/neo4j.svg" height="28" alt="Neo4j">
-</p>
-<p>
-<b>AI and data</b><br>
-<img src="assets/badges/langgraph.svg" height="28" alt="LangGraph">
-<img src="assets/badges/claude-api.svg" height="28" alt="Claude API">
-<img src="assets/badges/ollama.svg" height="28" alt="Ollama">
-<img src="assets/badges/scikit-learn.svg" height="28" alt="scikit-learn">
-<img src="assets/badges/onnx-runtime.svg" height="28" alt="ONNX Runtime">
-<img src="assets/badges/pandas.svg" height="28" alt="pandas">
-<img src="assets/badges/numpy.svg" height="28" alt="NumPy">
-</p>
-<p>
-<b>Cloud and DevOps</b><br>
-<img src="assets/badges/aws.svg" height="28" alt="AWS">
-<img src="assets/badges/google-cloud.svg" height="28" alt="Google Cloud">
-<img src="assets/badges/cloudflare.svg" height="28" alt="Cloudflare">
-<img src="assets/badges/vercel.svg" height="28" alt="Vercel">
-<img src="assets/badges/docker.svg" height="28" alt="Docker">
-<img src="assets/badges/terraform.svg" height="28" alt="Terraform">
-<img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions">
-<img src="assets/badges/n8n.svg" height="28" alt="n8n">
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg"><img src="assets/stack/languages-light.svg" width="405" alt="Languages: Python, TypeScript, JavaScript, SQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/back-end-dark.svg"><img src="assets/stack/back-end-light.svg" width="405" alt="Back end: FastAPI, Node.js, Express, Pydantic"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/front-end-dark.svg"><img src="assets/stack/front-end-light.svg" width="405" alt="Front end: React, Next.js, Vite, Tailwind CSS, Three.js, Streamlit"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/databases-dark.svg"><img src="assets/stack/databases-light.svg" width="405" alt="Databases: PostgreSQL, MongoDB, BigQuery, Supabase, ChromaDB, Neo4j"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ai-and-data-dark.svg"><img src="assets/stack/ai-and-data-light.svg" width="405" alt="AI and data: LangGraph, Claude API, Ollama, Gradio, scikit-learn, ONNX, pandas, NumPy"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/cloud-and-devops-dark.svg"><img src="assets/stack/cloud-and-devops-light.svg" width="405" alt="Cloud and DevOps: AWS, Google Cloud, Cloudflare, Vercel, Docker, Terraform, GitHub Actions, n8n"></picture>
 </p>
 
 ## Top projects
@@ -116,6 +71,6 @@ I build AI, data and cloud systems, and I handle the whole job: requirements, ar
     <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
     <source media="(max-width: 768px)" srcset="assets/stats-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" alt="3,437 contributions in a year and 46 public repositories. Main languages: Python, JavaScript and TypeScript.">
+    <img src="assets/stats-light.svg" alt="Contributions in the last year, public repositories, and main languages: Python, JavaScript and TypeScript.">
   </picture>
 </p>
