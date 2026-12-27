@@ -1,186 +1,121 @@
-<div align="center">
+<h1 align="center">Navodhya Fernando</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Navodhya Fernando - Senior Solutions Engineer" src="./assets/hero-light.svg" width="100%">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg"><img src="assets/typing-light.svg" alt="Senior Solutions Engineer. AI, data and cloud systems, from requirements to production."></picture>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/navodhya-fernando"><img src="assets/badges/linkedin.svg" height="34" alt="LinkedIn"></a>
+  <a href="mailto:hello@navodhya.dev"><img src="assets/badges/email.svg" height="34" alt="Email hello@navodhya.dev"></a>
+  <a href="https://www.behance.net/navodhyfernand"><img src="assets/badges/behance.svg" height="34" alt="Behance"></a>
+</p>
+
+## About me
+
+I build AI, data and cloud systems, and I handle the whole job: requirements, architecture, development, deployment and support.
+
+- **Work:** Senior Solutions Engineer at DreamShift Inc., and consultant at Averlem for front end, UI/UX and AI governance
+- **Study:** HND in Data Science at the National Innovation Centre, NIBM, Sri Lanka
+- **Currently building:** DreamShift One, a staff workspace with an AI service desk, and Guide Ayya, a Sri Lanka travel assistant
+- **Up next:** a LangGraph agent and a knowledge graph for Guide Ayya
+- **Interested in:** AI engineering, solutions engineering and sports analytics
+- **Reach me:** [hello@navodhya.dev](mailto:hello@navodhya.dev)
+
+## Tech stack
+
+<p>
+<b>Languages</b><br>
+<img src="assets/badges/python.svg" height="28" alt="Python">
+<img src="assets/badges/typescript.svg" height="28" alt="TypeScript">
+<img src="assets/badges/javascript.svg" height="28" alt="JavaScript">
+<img src="assets/badges/sql.svg" height="28" alt="SQL">
+</p>
+<p>
+<b>Front end</b><br>
+<img src="assets/badges/react.svg" height="28" alt="React">
+<img src="assets/badges/nextjs.svg" height="28" alt="Next.js">
+<img src="assets/badges/vite.svg" height="28" alt="Vite">
+<img src="assets/badges/tailwind-css.svg" height="28" alt="Tailwind CSS">
+<img src="assets/badges/threejs.svg" height="28" alt="Three.js">
+<img src="assets/badges/streamlit.svg" height="28" alt="Streamlit">
+</p>
+<p>
+<b>Back end</b><br>
+<img src="assets/badges/fastapi.svg" height="28" alt="FastAPI">
+<img src="assets/badges/nodejs.svg" height="28" alt="Node.js">
+<img src="assets/badges/express.svg" height="28" alt="Express">
+<img src="assets/badges/pydantic.svg" height="28" alt="Pydantic">
+</p>
+<p>
+<b>Databases</b><br>
+<img src="assets/badges/postgresql.svg" height="28" alt="PostgreSQL">
+<img src="assets/badges/mongodb.svg" height="28" alt="MongoDB">
+<img src="assets/badges/bigquery.svg" height="28" alt="BigQuery">
+<img src="assets/badges/supabase.svg" height="28" alt="Supabase">
+<img src="assets/badges/chromadb.svg" height="28" alt="ChromaDB">
+<img src="assets/badges/neo4j.svg" height="28" alt="Neo4j">
+</p>
+<p>
+<b>AI and data</b><br>
+<img src="assets/badges/langgraph.svg" height="28" alt="LangGraph">
+<img src="assets/badges/claude-api.svg" height="28" alt="Claude API">
+<img src="assets/badges/ollama.svg" height="28" alt="Ollama">
+<img src="assets/badges/scikit-learn.svg" height="28" alt="scikit-learn">
+<img src="assets/badges/onnx-runtime.svg" height="28" alt="ONNX Runtime">
+<img src="assets/badges/pandas.svg" height="28" alt="pandas">
+<img src="assets/badges/numpy.svg" height="28" alt="NumPy">
+</p>
+<p>
+<b>Cloud and DevOps</b><br>
+<img src="assets/badges/aws.svg" height="28" alt="AWS">
+<img src="assets/badges/google-cloud.svg" height="28" alt="Google Cloud">
+<img src="assets/badges/cloudflare.svg" height="28" alt="Cloudflare">
+<img src="assets/badges/vercel.svg" height="28" alt="Vercel">
+<img src="assets/badges/docker.svg" height="28" alt="Docker">
+<img src="assets/badges/terraform.svg" height="28" alt="Terraform">
+<img src="assets/badges/github-actions.svg" height="28" alt="GitHub Actions">
+<img src="assets/badges/n8n.svg" height="28" alt="n8n">
+</p>
+
+## Top projects
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dreamshift-one-dark.svg"><img src="assets/cards/dreamshift-one-light.svg" width="405" alt="DreamShift One. Staff workspace for projects, messages and time tracking, with an AI service desk that cites its sources. TypeScript, Next.js, FastAPI, LangGraph. DreamShift."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dreamshift-portal-dark.svg"><img src="assets/cards/dreamshift-portal-light.svg" width="405" alt="DreamShift Portal. Syncs company data into PostgreSQL every five minutes and shows it in one React portal. Python, FastAPI, React, Google Cloud. DreamShift."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tenderlens-ai-dark.svg"><img src="assets/cards/tenderlens-ai-light.svg" width="405" alt="TenderLens AI. Checks supplier documents against a tender and cites the page behind each finding. Python, LangGraph, FastAPI, React. 1st runners-up."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/flexicarbon-dark.svg"><img src="assets/cards/flexicarbon-light.svg" width="405" alt="FlexiCarbon 2.0. Suggests lower-carbon run times for factory machines from energy forecasts. TypeScript, React, FastAPI, ONNX. 1st place."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/talent-intelligence-dark.svg"><img src="assets/cards/talent-intelligence-light.svg" width="405" alt="Talent Intelligence. Reads CVs with a language model and ranks people against a job, with a reason for each score. Python, FastAPI, pgvector, Docker. DreamShift."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/insidef1-dark.svg"><img src="assets/cards/insidef1-light.svg" width="405" alt="InsideF1. Formula 1 data pipeline with live checks, shown as cars moving around a race circuit. JavaScript, Cloudflare, BigQuery. Group project."></picture>
+  <a href="https://github.com/Navodhya-Fernando/island-trails-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/guide-ayya-dark.svg"><img src="assets/cards/guide-ayya-light.svg" width="405" alt="Guide Ayya. Sri Lanka travel assistant that answers from collected sources and shows them. Python, FastAPI, ChromaDB, Gradio. Group project."></picture></a>
+  <a href="https://github.com/Navodhya-Fernando/PitchLink---Euro-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pitchlink-dark.svg"><img src="assets/cards/pitchlink-light.svg" width="405" alt="PitchLink. Passing networks from Euro 2024 that show how football teams connect. Python, NetworkX, Bokeh, Docker. Solo project."></picture></a>
+</p>
+
+<details>
+<summary><b>More projects</b></summary>
 <br>
 
-<a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:hello@navodhya.dev">Email</a> &nbsp;·&nbsp;
-<a href="https://github.com/Navodhya-Fernando?tab=repositories">Repositories</a>
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| Projects & Payments | Project reviews and payroll in two currencies, for DreamShift | Next.js, PostgreSQL |
+| [Website AI Assistant](https://github.com/Navodhya-Fernando/dreamshift-ai-support-intelligence) | Answers website visitors from a knowledge base, for DreamShift | Cloudflare Workers, Vectorize |
+| [The Online Kuppiya](https://github.com/Navodhya-Fernando/The-Online-Kuppiya) | Q&A forum for Sri Lankan university students. Group project | MongoDB, Express, React |
+| [F1 DataLens](https://github.com/Navodhya-Fernando/F1-DataLens) | Formula 1 season analytics. Group project | AWS Lambda, API Gateway, S3 |
+| [One More Try](https://github.com/Navodhya-Fernando/one-more-try) | Interview practice that runs on your own computer | FastAPI, Ollama, React |
 
-<br><br>
+</details>
 
-<strong>Senior Solutions Engineer at DreamShift</strong> | Sri Lanka
+## Awards
 
-</div>
+- **1st runners-up, Innodata AI Catalyst 2026:** TenderLens AI
+- **1st place, Octwave 3.0 (2026):** FlexiCarbon 2.0
 
-I work across **requirements, architecture, development, deployment and production support** for AI, data and cloud systems. My experience includes internal business applications, data platforms, retrieval-based AI and cloud integrations.
+## GitHub stats
 
-I am interested in **AI engineering, solutions engineering and sports analytics**.
-
----
-
-## 01 / Professional engineering work
-
-<sub>Selected work from DreamShift and Team Averlem. Production and organization repositories remain private. Descriptions cover engineering scope, not confidential systems or data.</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>DATA PLATFORM / DREAMSHIFT</sub>
-<h3>DreamShift Portal</h3>
-<p>Built data integrations and reporting workflows across sales, marketing and operations, including monitored syncs and access-controlled dashboards.</p>
-<sub>Python · FastAPI · React · PostgreSQL · Google Cloud Run · Docker</sub>
-</td>
-<td width="50%" valign="top">
-<sub>AI SYSTEMS / DREAMSHIFT</sub>
-<h3>Talent Intelligence</h3>
-<p>Built a pipeline for structured CV information, taxonomy-based entity resolution, explainable job matching and human review of uncertain results.</p>
-<sub>Python · FastAPI · PostgreSQL · pgvector · LLMs</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>INTERNAL APPLICATIONS / DREAMSHIFT</sub>
-<h3>DreamShift One</h3>
-<p>Worked on a staff workspace covering projects, tasks and communication, alongside an AI service desk with source-grounded responses.</p>
-<sub>Next.js · TypeScript · MongoDB · FastAPI · RAG</sub>
-</td>
-<td width="50%" valign="top">
-<sub>FULL-STACK SYSTEMS / DREAMSHIFT</sub>
-<h3>Projects &amp; Payments</h3>
-<p>Built project-submission, review, approval and payment-tracking workflows with role-based access and multi-currency handling.</p>
-<sub>Next.js · TypeScript · PostgreSQL · Supabase · Vercel</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>RETRIEVAL / DREAMSHIFT</sub>
-<h3>Website AI Assistant</h3>
-<p>Developed document-grounded answers, team handover and serverless integrations for visitor support.</p>
-<sub>JavaScript · Cloudflare Workers · Vectorize · D1</sub>
-</td>
-<td width="50%" valign="top">
-<sub>AI / TEAM AVERLEM</sub>
-<h3>TenderLens AI</h3>
-<p>Contributed React development, multilingual interfaces and validation steps for an AI-assisted tender and supplier review product.</p>
-<sub>React · TypeScript · FastAPI · LangGraph · Group project</sub>
-</td>
-</tr>
-</table>
-
-## 02 / Selected public and academic projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>LOCAL AI / SOLO</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/one-more-try">One More Try</a></h3>
-<p>Interview practice using local model inference to generate questions and give feedback based on a CV and job description.</p>
-<sub>FastAPI · Ollama · Gemma 3 · React</sub>
-</td>
-<td width="50%" valign="top">
-<sub>SPORTS ANALYTICS / SOLO</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/PitchLink---Euro-2024">PitchLink Euro 2024</a></h3>
-<p>Football passing networks, centrality measures and player communities in an interactive tactical visualisation.</p>
-<sub>Python · NetworkX · Bokeh · Docker</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>RAG &amp; ROUTING / NIBM GROUP PROJECT</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/island-trails-ai">Guide Ayya</a></h3>
-<p>Document-grounded Sri Lankan travel assistant. I coordinated the team and worked on ingestion, route planning and DevOps. LangGraph and knowledge graph features are planned.</p>
-<sub>Python · FastAPI · ChromaDB · Gradio</sub>
-</td>
-<td width="50%" valign="top">
-<sub>CLOUD / NIBM GROUP PROJECT</sub>
-<h3><a href="https://github.com/Navodhya-Fernando/F1-DataLens">F1 DataLens</a></h3>
-<p>Formula 1 analytics application using AWS serverless services. My work focused on cloud infrastructure, DevOps and backend integration.</p>
-<sub>AWS Lambda · API Gateway · S3 · CloudFront</sub>
-</td>
-</tr>
-</table>
-
-**Additional work:** [VocalViz](https://github.com/Navodhya-Fernando/vocal-viz) · [Movie Sampler](https://github.com/Navodhya-Fernando/movie-sampler) · [The Online Kuppiya](https://github.com/Navodhya-Fernando/The-Online-Kuppiya) (group project; backend, data engineering and DevOps; hosted demo under repair).
-
-**InsideF1:** Team data engineering project. As cloud and system architect, I designed the cloud architecture, integrated pipeline components and developed the Race Control interface. The organization code and work-in-progress components are not presented as public releases.
-
----
-
-## 03 / Engineering toolbox
-
-<div align="center">
-
-<img alt="Technology icons: Python, TypeScript, JavaScript, React, Next.js, FastAPI, PostgreSQL, MongoDB, AWS, Google Cloud, Docker, Cloudflare, Git and GitHub Actions" src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,fastapi,postgres,mongodb,aws,gcp,docker,cloudflare,git,githubactions&perline=7" />
-
-</div>
-
-<br>
-
-| Area | Tools and technologies |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, SQL |
-| **Web and APIs** | React, Next.js, FastAPI, Node.js, Express |
-| **AI and data** | LLM integration, RAG, ChromaDB, pgvector, pandas, PostgreSQL, MongoDB |
-| **Cloud** | AWS, Google Cloud, Cloudflare, Supabase, Vercel |
-| **Delivery and automation** | Docker, GitHub Actions, Git, n8n, CI/CD |
-
----
-
-## 04 / Experience and education
-
-| Experience | Period |
-| :--- | :--- |
-| **Senior Solutions Engineer**, DreamShift | Dec 2026 - present |
-| Data & Web Systems Engineer, DreamShift | Oct 2025 - Dec 2026 |
-| Data & Operations Specialist, DreamShift | Jun 2024 - Oct 2025 |
-
-| Education | Period |
-| :--- | :--- |
-| **HND in Data Science**, NIBM | Dec 2025 - Feb 2027 (expected) |
-| Advanced Diploma in Data Science, NIBM | Sep 2024 - Sep 2025 |
-
----
-
-## 05 / Awards and hackathons
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>FIRST PLACE / TEAM ZEEBLITZ</sub>
-<h3>Octwave 3.0</h3>
-<p>FlexiCarbon 2.0, an industrial scheduling and energy-efficiency project. My work included the operator interface, data visualisation and AI-governance elements.</p>
-</td>
-<td width="50%" valign="top">
-<sub>FIRST RUNNER-UP / TEAM AVERLEM</sub>
-<h3>Innodata AI Catalyst 2026</h3>
-<p>External Category, TenderLens AI. My work included React interfaces, multilingual support and validation steps.</p>
-</td>
-</tr>
-</table>
-
-**Hackathon participation:** MLH-affiliated Massachusetts hackathon, 2026. Exact event name and official participation badge to be linked after verification.
-
----
-
-## 06 / Public GitHub activity
-
-<div align="center">
-<img alt="Public GitHub repository activity, refreshed from public GitHub data" src="./assets/public-activity.svg" width="95%">
-</div>
-
-<sub>This panel uses public repository metadata only. Private organization projects, source code and business data are excluded.</sub>
-
----
-
-<div align="center">
-<strong>Let's connect</strong>
-
-<a href="mailto:hello@navodhya.dev">hello@navodhya.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a>
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/stats-mobile-dark.svg">
+    <source media="(max-width: 768px)" srcset="assets/stats-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" alt="3,437 contributions in a year and 46 public repositories. Main languages: Python, JavaScript and TypeScript.">
+  </picture>
+</p>
