@@ -19,18 +19,16 @@
 **[DreamShift Portal](./WORK.md#dreamshift-portal)** &nbsp; Automated sales and finance reports with five-minute data syncs.
 
 <p align="center">
-  <a href="./WORK.md#flexicarbon-20"><picture>
-    <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/flexicarbon-mobile-dark.svg">
-    <source media="(max-width: 650px)" srcset="./assets/flexicarbon-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/flexicarbon-dark.svg">
-    <img src="./assets/flexicarbon-light.svg" width="49%" alt="FlexiCarbon 2.0 · First place at Octwave 3.0 with Team ZeeBlitz">
-  </picture></a>
-  <a href="./WORK.md#tenderlens-ai"><picture>
-    <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/tenderlens-mobile-dark.svg">
-    <source media="(max-width: 650px)" srcset="./assets/tenderlens-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tenderlens-dark.svg">
-    <img src="./assets/tenderlens-light.svg" width="49%" alt="TenderLens AI · First runner-up at Innodata AI Catalyst 2026 with Team Averlem">
-  </picture></a>
+  <a href="./WORK.md#flexicarbon-20"><picture><source
+    media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/flexicarbon-mobile-dark.svg"><source
+    media="(max-width: 650px)" srcset="./assets/flexicarbon-mobile-light.svg"><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/flexicarbon-dark.svg"><img
+    src="./assets/flexicarbon-light.svg" width="49%" alt="FlexiCarbon 2.0 · First place at Octwave 3.0 with Team ZeeBlitz"></picture></a>
+  <a href="./WORK.md#tenderlens-ai"><picture><source
+    media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="./assets/tenderlens-mobile-dark.svg"><source
+    media="(max-width: 650px)" srcset="./assets/tenderlens-mobile-light.svg"><source
+    media="(prefers-color-scheme: dark)" srcset="./assets/tenderlens-dark.svg"><img
+    src="./assets/tenderlens-light.svg" width="49%" alt="TenderLens AI · First runner-up at Innodata AI Catalyst 2026 with Team Averlem"></picture></a>
 </p>
 
 ### Tech stack
