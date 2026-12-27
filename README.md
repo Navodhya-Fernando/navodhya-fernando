@@ -12,14 +12,18 @@
 
 ## About me
 
-I build AI, data and cloud systems, and I handle the whole job: requirements, architecture, development, deployment and support.
+I build AI, data and cloud systems, and I handle the whole job, from requirements to support.
 
-- **Work:** Senior Solutions Engineer at DreamShift Inc., and consultant at Averlem for front end, UI/UX and AI governance
-- **Study:** HND in Data Science at the National Innovation Centre, NIBM, Sri Lanka
-- **Currently building:** DreamShift One, a staff workspace with an AI service desk, and Guide Ayya, a Sri Lanka travel assistant
-- **Up next:** a LangGraph agent and a knowledge graph for Guide Ayya
-- **Interested in:** AI engineering, solutions engineering and sports analytics
-- **Reach me:** [hello@navodhya.dev](mailto:hello@navodhya.dev)
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/about-mobile-dark.svg">
+    <source media="(max-width: 768px)" srcset="assets/about-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+    <img src="assets/about-light.svg" alt="Requirements, architecture, development, deployment and support. Work: Senior Solutions Engineer at DreamShift Inc., Sri Lanka. Consulting: Averlem, for front end, UI/UX and AI governance. Study: HND in Data Science, National Innovation Centre, NIBM. Building now: DreamShift One and Guide Ayya. Next: a LangGraph agent and a knowledge graph for Guide Ayya.">
+  </picture>
+</p>
+
+I'm interested in **AI engineering**, **solutions engineering** and **sports analytics**. Write to me at [hello@navodhya.dev](mailto:hello@navodhya.dev).
 
 ## Tech stack
 
@@ -27,7 +31,7 @@ I build AI, data and cloud systems, and I handle the whole job: requirements, ar
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/languages-dark.svg"><img src="assets/stack/languages-light.svg" width="405" alt="Languages: Python, TypeScript, JavaScript, SQL"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/back-end-dark.svg"><img src="assets/stack/back-end-light.svg" width="405" alt="Back end: FastAPI, Node.js, Express, Pydantic"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/front-end-dark.svg"><img src="assets/stack/front-end-light.svg" width="405" alt="Front end: React, Next.js, Vite, Tailwind CSS, Three.js, Streamlit"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/databases-dark.svg"><img src="assets/stack/databases-light.svg" width="405" alt="Databases: PostgreSQL, Neon, MongoDB, BigQuery, Supabase, ChromaDB, Neo4j, Airtable"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-stores-dark.svg"><img src="assets/stack/data-stores-light.svg" width="405" alt="Databases: PostgreSQL, Neon, MongoDB, BigQuery, Supabase, ChromaDB, Neo4j, Airtable"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/ai-and-data-dark.svg"><img src="assets/stack/ai-and-data-light.svg" width="405" alt="AI and data: LangGraph, Claude API, Ollama, Gradio, scikit-learn, ONNX, pandas, NumPy"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/cloud-and-devops-dark.svg"><img src="assets/stack/cloud-and-devops-light.svg" width="405" alt="Cloud and DevOps: AWS, Google Cloud, Cloudflare, Vercel, Docker, Terraform, GitHub Actions, n8n"></picture>
 </p>
