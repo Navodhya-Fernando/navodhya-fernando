@@ -1,37 +1,100 @@
-# Navodhya Fernando
+<div align="center">
 
-Senior Solutions Engineer at DreamShift | Sri Lanka
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Navodhya Fernando - Senior Solutions Engineer" src="./assets/hero-light.svg" width="100%">
+</picture>
 
-I work on AI, data and cloud systems, from understanding requirements and planning architecture to development, deployment and production support.
+<br>
 
-My main tools are Python, SQL, FastAPI, Next.js, LLMs, RAG, Google Cloud and AWS. I am interested in AI and solutions engineering roles, with a longer-term interest in sports analytics.
+<a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="mailto:hello@navodhya.dev">Email</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://github.com/Navodhya-Fernando?tab=repositories">Repositories</a>
 
-## Selected projects
+</div>
 
-- **[One More Try](https://github.com/Navodhya-Fernando/one-more-try)** - Local AI interview practice using FastAPI, Ollama and Gemma 3. Solo project.
-- **[Guide Ayya](https://github.com/Navodhya-Fernando/island-trails-ai)** - Group project exploring document-grounded travel answers and route planning in Sri Lanka. My work includes ingestion and route planning. Knowledge graph and LangGraph agent work is planned, not implemented.
-- **[PitchLink Euro 2024](https://github.com/Navodhya-Fernando/PitchLink---Euro-2024)** - Football passing-network analysis and interactive visualisation using Python and graph algorithms. Solo project.
-- **[F1 DataLens](https://github.com/Navodhya-Fernando/F1-DataLens)** - Group Formula 1 analytics project using AWS. I worked on the cloud infrastructure, DevOps and backend.
-- **[VocalViz](https://github.com/Navodhya-Fernando/vocal-viz)** - Browser-based audio analysis and visualisation. Solo project.
-- **[Movie Sampler](https://github.com/Navodhya-Fernando/movie-sampler)** - Data sampling and dataset-building application using Python, Streamlit and MongoDB. Solo project.
+### From requirements to production.
 
-## Experience
+I design, build and support internal AI, data and cloud systems at **DreamShift**, working across requirements, architecture, development, deployment and production support.
 
-- **Senior Solutions Engineer**, DreamShift | Dec 2026 - present
-- **Data & Web Systems Engineer**, DreamShift | Oct 2025 - Dec 2026
-- **Data & Operations Specialist**, DreamShift | Jun 2024 - Oct 2025
+My core tools are **Python, SQL, FastAPI, Next.js, LLMs, RAG, Google Cloud and AWS**. I am interested in AI and solutions engineering roles, and in applying engineering to sports analytics over time.
 
-## Education
+---
 
-- **HND in Data Science**, NIBM | Dec 2025 - Feb 2027 (expected)
-- **Advanced Diploma in Data Science**, NIBM | Sep 2024 - Sep 2025
+### 01 / Selected projects
 
-## Awards
+<table>
+<tr>
+<td width="50%" valign="top">
+<sub>AI APPLICATION / SOLO</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/one-more-try">One More Try</a></h3>
+<p>Interview practice using a local language model. Turns a CV and job description into tailored questions and feedback.</p>
+<sub>Python · FastAPI · Ollama · Gemma 3</sub>
+</td>
+<td width="50%" valign="top">
+<sub>RETRIEVAL &amp; ROUTING / TEAM</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/island-trails-ai">Guide Ayya</a></h3>
+<p>A Sri Lankan travel assistant that answers from retrieved sources and plans routes. I worked on data ingestion and routing.</p>
+<sub>Python · RAG · FastAPI · NIBM group project</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<sub>SPORTS DATA / SOLO</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/PitchLink---Euro-2024">PitchLink Euro 2024</a></h3>
+<p>Football passing networks analysed with graph algorithms and explored through an interactive tactical view.</p>
+<sub>Python · NetworkX · Bokeh · Neo4j utilities</sub>
+</td>
+<td width="50%" valign="top">
+<sub>CLOUD &amp; SPORTS ANALYTICS / TEAM</sub>
+<h3><a href="https://github.com/Navodhya-Fernando/F1-DataLens">F1 DataLens</a></h3>
+<p>A Formula 1 analytics application built for a cloud computing module. My focus was cloud, DevOps and backend work.</p>
+<sub>AWS S3 · Lambda · API Gateway · NIBM group project</sub>
+</td>
+</tr>
+</table>
 
+**More work:** [VocalViz](https://github.com/Navodhya-Fernando/vocal-viz) (audio analysis) · [Movie Sampler](https://github.com/Navodhya-Fernando/movie-sampler) (MongoDB data sampling) · [The Online Kuppiya](https://github.com/Navodhya-Fernando/The-Online-Kuppiya) (group NoSQL project; backend, data engineering and DevOps, with the live demo currently under repair).
+
+Guide Ayya's README lists the project contributors and their roles. F1 DataLens was a group project; the full teammate list will be added once verified.
+
+---
+
+### 02 / Engineering focus
+
+| Systems development | AI and data | Cloud and delivery |
+| :--- | :--- | :--- |
+| Python · FastAPI · Next.js | SQL · LLM applications · RAG | Google Cloud · AWS · deployment and support |
+
+---
+
+### 03 / Experience
+
+| Period | Role |
+| :--- | :--- |
+| Dec 2026 - present | **Senior Solutions Engineer**, DreamShift |
+| Oct 2025 - Dec 2026 | Data & Web Systems Engineer, DreamShift |
+| Jun 2024 - Oct 2025 | Data & Operations Specialist, DreamShift |
+
+---
+
+### 04 / Education and recognition
+
+**NIBM, Sri Lanka**
+- HND in Data Science, Dec 2025 - Feb 2027 (expected)
+- Advanced Diploma in Data Science, Sep 2024 - Sep 2025
+
+**Awards**
 - **1st place, Octwave 3.0** - FlexiCarbon 2.0, Team ZeeBlitz
-- **First runner-up, Innodata AI Catalyst 2026 (External Category)** - TenderLens AI, Team Averlem
+- **First runner-up, Innodata AI Catalyst 2026, External Category** - TenderLens AI, Team Averlem
 
-## Contact
+---
 
-- Email: [hello@navodhya.dev](mailto:hello@navodhya.dev)
-- LinkedIn: [navodhya-fernando](https://www.linkedin.com/in/navodhya-fernando)
+<div align="center">
+
+<sub>Interested in AI systems, solutions engineering and sports analytics.</sub>
+
+<br>
+
+<a href="mailto:hello@navodhya.dev">hello@navodhya.dev</a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://www.linkedin.com/in/navodhya-fernando">LinkedIn</a>
+
+</div>
